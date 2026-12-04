@@ -1,0 +1,24 @@
+{
+    "urgency_mapping": {
+        "Total loss of service": {
+            "priority": "P1",
+            "sla": "1:00:00",
+            "sla_hours": 1
+        },
+        "Severe disruption": {
+            "priority": "P2",
+            "sla": "4:00:00",
+            "sla_hours": 4
+        },
+        "Slight disruption": {
+            "priority": "P3",
+            "sla": "48:00:00",
+            "sla_hours": 48
+        },
+        "No disruption": {
+            "priority": "P4",
+            "sla": "48:00:00",
+            "sla_hours": 48
+        }
+    }
+}
